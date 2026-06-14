@@ -1,0 +1,6 @@
+{
+  "name": "Car Price ML Predictor",
+  "description": "An interactive machine learning platform to train Ridge regression models on car resale data, visualize preprocessing pipelines and standardized weights, and export production-ready Pandas/Scikit-learn Python scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
